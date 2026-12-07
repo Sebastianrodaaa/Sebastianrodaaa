@@ -2,12 +2,12 @@
   "account_created": "2024-05-18T17:25:47Z",
   "followers": 15,
   "contributed": 1,
-  "repos": 25,
+  "repos": 28,
   "stars": 1,
   "forks": 0,
-  "commits": 1871,
-  "loc_add": 459322,
-  "loc_del": 11444,
+  "commits": 1884,
+  "loc_add": 481973,
+  "loc_del": 11450,
   "loc": {
     "Sebastianrodaaa/arc-rain-monad": {
       "additions": 3,
@@ -323,6 +323,21 @@
       "additions": 977,
       "deletions": 23,
       "oid": "9b534cedea6ebc7c83ff23e60fcde00ece799bb0"
+    },
+    "Sebastianrodaaa/tripwire": {
+      "additions": 2106,
+      "deletions": 2,
+      "oid": "72d967140881aea4b5ddb75e6d6235de687d9ff7"
+    },
+    "Sebastianrodaaa/mcp-misbind-bench": {
+      "additions": 19414,
+      "deletions": 2,
+      "oid": "3a28a40314b1a60c1fb4b01151ef9c4494d323d9"
+    },
+    "Sebastianrodaaa/intent-seal": {
+      "additions": 1131,
+      "deletions": 2,
+      "oid": "60225bdfc76984c2f204cfb7d03d2975ae508f8b"
     }
   }
 }
