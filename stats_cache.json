@@ -2,12 +2,12 @@
   "account_created": "2024-05-18T17:25:47Z",
   "followers": 15,
   "contributed": 1,
-  "repos": 28,
+  "repos": 30,
   "stars": 2,
   "forks": 0,
-  "commits": 1910,
-  "loc_add": 481973,
-  "loc_del": 11450,
+  "commits": 1913,
+  "loc_add": 486876,
+  "loc_del": 11698,
   "loc": {
     "Sebastianrodaaa/arc-rain-monad": {
       "additions": 3,
@@ -338,6 +338,16 @@
       "additions": 1131,
       "deletions": 2,
       "oid": "60225bdfc76984c2f204cfb7d03d2975ae508f8b"
+    },
+    "Sebastianrodaaa/eyecandy-mcp": {
+      "additions": 4529,
+      "deletions": 248,
+      "oid": "41b1a9b2cdd0ab76aca27e65398f536225fadcf7"
+    },
+    "Sebastianrodaaa/black-banner-readme": {
+      "additions": 374,
+      "deletions": 0,
+      "oid": "ff5837ef09b4f70d34339d3befb21c82584afbb8"
     }
   }
 }
